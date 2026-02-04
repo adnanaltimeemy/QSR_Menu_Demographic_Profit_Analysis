@@ -1,0 +1,11 @@
+brand,segment,tx_share,avg_ticket,notes
+Dunkin,Commuters / morning routine,0.45,5.5,High frequency; beverage-led; time-sensitive
+Dunkin,Value seekers,0.2,4.75,Respond to deals; can be price sensitive
+Dunkin,Students / younger,0.15,6.25,Iced/sweet drinks; seasonal interest
+Dunkin,Families / snackers,0.1,9.5,Multi-item orders; donuts/bakery
+Dunkin,Delivery / digital,0.1,11.0,Higher ticket; fees/commissions may apply
+Tim Hortons,Commuters / morning routine,0.4,5.25,Coffee + breakfast items
+Tim Hortons,Value seekers,0.2,4.9,Deals + combos
+Tim Hortons,Families / group sharing,0.15,10.25,Timbits/donuts; multi-item
+Tim Hortons,Lunch regulars,0.15,8.75,Soups/sandwiches (market-dependent)
+Tim Hortons,Delivery / digital,0.1,12.0,Higher ticket; commission drag possible
